@@ -16,7 +16,7 @@
 ## Capability highlights
 
 - Core product sources and documentation in this repository
-- Proprietary commercial packaging (LICENSE + ACQUISITION.md)
+- MIT License and acquisition brief (LICENSE + ACQUISITION.md)
 - Buyer diligence materials under docs/acquisition/
 
 ## Usually excluded
