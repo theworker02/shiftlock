@@ -1,13 +1,10 @@
-# Commercial licensing — shiftlock
+# Commercial use and optional agreements
 
-shiftlock is **source-available proprietary software**, not open source.
+The [MIT License](./LICENSE) permits production use, redistribution, embedding and commercial hosting without a paid license. Include the copyright and permission notices in all copies or substantial portions of the software.
 
-- **Evaluation:** You may view, clone, and try shiftlock for non-production evaluation under [`LICENSE`](./LICENSE).
-- **Everything else:** Production use, redistribution, SaaS/hosted offerings, CI gates for shipping products, and other commercial use require a **paid commercial license**.
+This guidance on optional agreements is not legal advice, a binding quote or a purchase agreement.
 
-This file describes how to inquire about a commercial license. It is **not** legal advice and is **not** itself a binding quote or purchase agreement.
-
-## What a commercial license typically covers
+## Optional commercial agreements
 
 Commercial terms are negotiated case-by-case. Topics often include:
 
@@ -17,7 +14,7 @@ Commercial terms are negotiated case-by-case. Topics often include:
 - Support or update expectations (if offered)
 - Seat, org, or deployment scope
 
-## How to buy / inquire
+## How to inquire
 
 1. Open a private channel with GitHub **[@theworker02](https://github.com/theworker02)** (preferred).
 2. Reference **shiftlock** and whether you need: production use, redistribution, SaaS, or acquisition / partnership.
@@ -25,9 +22,9 @@ Commercial terms are negotiated case-by-case. Topics often include:
 
 Optional: open a GitHub Discussion or Issue titled `Commercial license inquiry` with non-sensitive details only — do not paste secrets.
 
-## License transition & enforcement
+## License history
 
-Read [`LICENSE_TRANSITION_NOTICE.md`](./LICENSE_TRANSITION_NOTICE.md) for the diligence-ready letter on historical open-source copies versus current proprietary terms, and enforcement by the copyright holder and/or any acquirer/successor.
+[LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) describes an earlier transition. See [LICENSE](./LICENSE) for current terms.
 
 ## Contact
 
@@ -36,4 +33,4 @@ Read [`LICENSE_TRANSITION_NOTICE.md`](./LICENSE_TRANSITION_NOTICE.md) for the di
 
 ## After sale
 
-A completed acquisition or commercial license does **not** automatically convert ShiftLock to open source. Post-closing rights are only those granted in the definitive agreement; absent an express open-source relicense, the Product stays proprietary.
+For additional rights or services included in a sale, refer to the definitive agreement.
